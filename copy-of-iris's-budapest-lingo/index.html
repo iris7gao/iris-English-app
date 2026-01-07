@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iris's English Learning - Budapest Luxury Edition</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            budapest: {
+              pink: '#F7C5CC', 
+              darkPink: '#E8A0BF',
+              deepPink: '#C87495',
+              blue: '#B4D4EE', 
+              darkBlue: '#8CB9D8',
+              cream: '#FFF9F1',
+              gold: '#D4AF37',
+              luxury: '#2C3E50'
+            }
+          },
+          backgroundImage: {
+            'paper-texture': "url('https://www.transparenttextures.com/patterns/natural-paper.png')",
+            'gold-gradient': "linear-gradient(135deg, #D4AF37 0%, #F1D382 50%, #D4AF37 100%)",
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { 
+      font-family: 'Inter', sans-serif; 
+      background-color: #FFF9F1;
+      background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png');
+    }
+    h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+    .fancy-serif { font-family: 'Cormorant Garamond', serif; }
+    
+    .glass { background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(16px); }
+    .luxury-shadow { box-shadow: 0 20px 50px -10px rgba(232, 160, 191, 0.3); }
+    
+    /* Elegant scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #FFF9F1; }
+    ::-webkit-scrollbar-thumb { background: #E8A0BF; border-radius: 10px; }
+
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      position: relative;
+    }
+    .gold-border::after {
+      content: '';
+      position: absolute;
+      inset: 2px;
+      border: 1px solid rgba(212, 175, 55, 0.1);
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float { animation: float 6s ease-in-out infinite; }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="text-slate-800 antialiased">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

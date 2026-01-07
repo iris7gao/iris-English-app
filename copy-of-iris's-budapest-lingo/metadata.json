@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Iris's Budapest Lingo",
+  "description": "An intelligent English learning app focused on Digital Marketing, featuring AI-powered conversations, vocabulary management, photo translation, and TV show learning.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
